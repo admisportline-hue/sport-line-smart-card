@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sport Line | Smart Card</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.tarjeta {
+  position: relative;
+  width: min(100vw, 464px);
+  aspect-ratio: 928 / 1600;
+  background-image: url("Tarjeta%20inteligente%20Sport%20Line%20Fitness.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.boton {
+  position: absolute;
+  left: 19.8%;
+  width: 60.4%;
+  height: 7.5%;
+  display: block;
+  border-radius: 50px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.boton:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+}
+
+.whatsapp { top: 40.9%; }
+.facebook  { top: 49.5%; }
+.instagram { top: 58.2%; }
+.tiktok    { top: 66.9%; }
+.catalogo  { top: 75.6%; }
+.web       { top: 84.3%; }
+</style>
+</head>
+
+<body>
+
+<main class="tarjeta" aria-label="Smart Card Sport Line">
+
+<a class="boton whatsapp"
+href="https://wa.me/519XXXXXXXX"
+target="_blank"
+aria-label="WhatsApp"></a>
+
+<a class="boton facebook"
+href="https://www.facebook.com/sportlineoficiall"
+target="_blank"
+aria-label="Facebook"></a>
+
+<a class="boton instagram"
+href="https://www.instagram.com/sportlineoficial_/"
+target="_blank"
+aria-label="Instagram"></a>
+
+<a class="boton tiktok"
+href="https://www.tiktok.com/@sportline_oficial"
+target="_blank"
+aria-label="TikTok"></a>
+
+<a class="boton catalogo"
+href="#"
+target="_blank"
+aria-label="Catálogo"></a>
+
+<a class="boton web"
+href="#"
+target="_blank"
+aria-label="Página web"></a>
+
+</main>
+
+</body>
+</html>
